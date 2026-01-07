@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio Irpan Hilmi</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav>
+        <div class="logo">Portfolio.</div>
+        <ul class="nav-links">
+            <li><a href="#home" class="active">Beranda</a></li>
+            <li><a href="#about">Tentang</a></li>
+            <li><a href="#services">Layanan</a></li>
+            <li><a href="#projects">Portfolio</a></li>
+            <li><a href="#contact">Kontak</a></li>
+        </ul>
+    </nav>
+
+    <!-- Home Section -->
+    <section id="home" class="home">
+        <div class="home-content">
+            <h3>Halo, <span class="highlight">Saya</span></h3>
+            <h1><span class="typing-text">Irpan Hilmi</span></h1>
+            <h2>Full Stack Developer & Creative Designer</h2>
+            <p>Saya menciptakan pengalaman digital yang luar biasa melalui pengembangan web yang inovatif dan solusi desain yang menakjubkan. Saya bersemangat dalam menciptakan aplikasi yang berpusat pada pengguna dan memberikan dampak positif.</p>
+            <div class="social-icons">
+                <a href="#" title="Facebook"><i class="fab fa-facebook-f"></i></a>
+                <a href="#" title="Twitter"><i class="fab fa-twitter"></i></a>
+                <a href="#" title="Instagram"><i class="fab fa-instagram"></i></a>
+                <a href="#" title="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+            </div>
+            <div class="btn-container">
+                <a href="#" class="btn">Download CV</a>
+                <a href="#contact" class="btn btn-secondary">Hubungi saya</a>
+            </div>
+        </div>
+        <div class="home-image">
+            <img src="e19cfe9f-5215-4345-8cd7-012750fa547c.jpg" alt="Profile" class="profile-pic">
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="about-image">
+            <img src="Jujutsu Kaisen - Ryomen Sukuna icon_.jpg" alt="About Me" style="border-radius: 10px; box-shadow: 0 0 20px rgba(255, 0, 0, 0.3);">
+        </div>
+        <div class="about-content">
+            <h2>Tentang  <span class="highlight">Saya</span></h2>
+            <p>Sebagai Full Stack Developer, saya menyalurkan kekuatan inovasi yang tiada henti untuk membangun kerajaan digital. Mengambil inspirasi dari Raja Kutukan, saya menciptakan solusi web yang mendominasi dunia digital dengan presisi, kreativitas, dan kekuatan yang tak tergoyahkan.</p>
+            <p>Kemampuan saya meliputi teknologi mutakhir dan penguasaan desain. Saya mengubah ide menjadi kenyataan, menciptakan aplikasi yang tidak hanya berkinerja sempurna tetapi juga meninggalkan jejak yang tak terhapuskan di dunia web.</p>
+            <div class="skills-preview" style="margin-top: 2rem;">
+                <div style="display: flex; gap: 1rem; flex-wrap: wrap;">
+                    <span style="background: rgba(255, 0, 0, 0.1); padding: 0.5rem 1rem; border-radius: 20px; font-size: 0.9rem; color: #ff0000;">React</span>
+                    <span style="background: rgba(255, 0, 0, 0.1); padding: 0.5rem 1rem; border-radius: 20px; font-size: 0.9rem; color: #ff0000;">Node.js</span>
+                    <span style="background: rgba(255, 0, 0, 0.1); padding: 0.5rem 1rem; border-radius: 20px; font-size: 0.9rem; color: #ff0000;">Python</span>
+                    <span style="background: rgba(255, 0, 0, 0.1); padding: 0.5rem 1rem; border-radius: 20px; font-size: 0.9rem; color: #ff0000;">UI/UX</span>
+                </div>
+            </div>
+            <a href="#services" class="btn" style="margin-top: 2rem;">Layanan Saya</a>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services">
+        <h2 class="section-title">Projek <span class="highlight">Saya</span></h2>
+        <div class="services-container">
+            <div class="service-card">
+                <div class="service-icon">&lt;/&gt;</div>
+                <h3>Pengembangan Website</h3>
+                <p>Membangun website modern, responsif, dan cepat menggunakan teknologi terbaru
+                    seperti HTML, CSS, JavaScript, React, dan Node.js.</p>
+                <a href="#" class="btn">Selengkapnya</a>
+            </div>
+            <div class="service-card">
+                <div class="service-icon">✏</div>
+                <h3>Desain Grafis</h3>
+                <p>Mendesain tampilan visual yang menarik, profesional, dan sesuai identitas brand
+                    untuk website, aplikasi, dan media digital.</p>
+                <a href="#" class="btn">Selengkapnya</a>
+            </div>
+            <div class="service-card">
+                <div class="service-icon">📊</div>
+                <h3>Pemasaran digital</h3>
+                <p>Strategi pemasaran digital untuk meningkatkan jangkauan, interaksi,
+                    dan pertumbuhan brand melalui media sosial dan konten kreatif.</p>
+                <a href="#" class="btn">Selengkapnya</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects">
+    <h2 class="section-title">Kumpulan <span class="highlight">Portofolio</span></h2>
+
+    <div class="posts-grid">
+
+        <div class="post-card"
+            data-image="https://picsum.photos/400/400?random=1"
+            data-caption="Website E-commerce: Toko online responsif yang dibangun menggunakan React dan Node.js, dilengkapi dengan sistem pembayaran aman dan manajemen stok secara real-time.">
+
+            <img src="https://picsum.photos/400/400?random=1" alt="Proyek Website E-commerce" class="post-image">
+
+            <div class="post-content">
+                <div class="post-header">
+                    <img src="Jujutsu Kaisen - Ryomen Sukuna icon_.jpg" alt="Avatar Pengembang" class="post-avatar">
+                    <div class="post-info">
+                        <h4>Platform E-commerce</h4>
+                        <span>Pengembangan Web</span>
+                    </div>
+                </div>
+
+                <p class="post-caption">
+                    Website E-commerce modern yang responsif, dibangun menggunakan React dan Node.js,
+                    dengan fitur pembayaran aman serta pengelolaan produk dan stok secara real-time.
+                </p>
+
+                <div class="post-actions">
+                    <div>
+                        <button class="action-btn view-demo-btn">
+                            <i class="fas fa-eye"></i> Lihat Demo
+                        </button>
+                        <button class="action-btn view-details-btn">
+                            <i class="fas fa-info-circle"></i> Detail
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="post-card"
+            data-image="https://picsum.photos/400/400?random=2"
+            data-caption="Desain UI/UX Aplikasi Mobile: Tampilan modern untuk aplikasi pelacak kebugaran yang dirancang menggunakan Figma dan Adobe XD dengan fokus pada kenyamanan pengguna.">
+
+            <img src="https://picsum.photos/400/400?random=2" alt="Proyek Desain Aplikasi Fitness" class="post-image">
+
+            <div class="post-content">
+                <div class="post-header">
+                    <img src="Jujutsu Kaisen - Ryomen Sukuna icon_.jpg" alt="Avatar Pengembang" class="post-avatar">
+                    <div class="post-info">
+                        <h4>Desain Aplikasi Fitness</h4>
+                        <span>Desain UI/UX</span>
+                    </div>
+                </div>
+
+                <p class="post-caption">
+                    Desain antarmuka aplikasi kebugaran dengan tampilan modern dan intuitif,
+                    dibuat menggunakan Figma dan Adobe XD untuk meningkatkan pengalaman pengguna.
+                </p>
+
+                <div class="post-actions">
+                    <div>
+                        <button class="action-btn view-demo-btn">
+                            <i class="fas fa-eye"></i> Lihat Demo
+                        </button>
+                        <button class="action-btn view-details-btn">
+                            <i class="fas fa-info-circle"></i> Detail
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="post-card"
+            data-image="https://picsum.photos/400/400?random=3"
+            data-caption="Dashboard Visualisasi Data: Dashboard interaktif menggunakan D3.js dan Python untuk menampilkan analisis data secara real-time.">
+
+            <img src="https://picsum.photos/400/400?random=3" alt="Proyek Dashboard Analitik" class="post-image">
+
+            <div class="post-content">
+                <div class="post-header">
+                    <img src="Jujutsu Kaisen - Ryomen Sukuna icon_.jpg" alt="Avatar Pengembang" class="post-avatar">
+                    <div class="post-info">
+                        <h4>Dashboard Analitik</h4>
+                        <span>Visualisasi Data</span>
+                    </div>
+                </div>
+
+                <p class="post-caption">
+                    Dashboard interaktif untuk analisis data bisnis menggunakan D3.js dan Python,
+                    menampilkan informasi secara real-time dan mudah dipahami.
+                </p>
+
+                <div class="post-actions">
+                    <div>
+                        <button class="action-btn view-demo-btn">
+                            <i class="fas fa-eye"></i> Lihat Demo
+                        </button>
+                        <button class="action-btn view-details-btn">
+                            <i class="fas fa-info-circle"></i> Detail
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="post-card"
+            data-image="https://picsum.photos/400/400?random=4"
+            data-caption="Paket Identitas Brand: Pembuatan identitas visual lengkap untuk startup teknologi, meliputi logo, warna, tipografi, dan materi promosi.">
+
+            <img src="https://picsum.photos/400/400?random=4" alt="Proyek Identitas Brand" class="post-image">
+
+            <div class="post-content">
+                <div class="post-header">
+                    <img src="Jujutsu Kaisen - Ryomen Sukuna icon_.jpg" alt="Avatar Pengembang" class="post-avatar">
+                    <div class="post-info">
+                        <h4>Identitas Brand</h4>
+                        <span>Desain Grafis</span>
+                    </div>
+                </div>
+
+                <p class="post-caption">
+                    Pembuatan identitas brand lengkap untuk startup teknologi,
+                    mencakup logo, palet warna, tipografi, dan materi pemasaran.
+                </p>
+
+                <div class="post-actions">
+                    <div>
+                        <button class="action-btn view-demo-btn">
+                            <i class="fas fa-eye"></i> Lihat Demo
+                        </button>
+                        <button class="action-btn view-details-btn">
+                            <i class="fas fa-info-circle"></i> Detail
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="post-card"
+            data-image="https://picsum.photos/400/400?random=5"
+            data-caption="Kampanye Media Sosial: Strategi pemasaran digital yang berhasil meningkatkan interaksi hingga 300% melalui konten kreatif dan iklan terarah.">
+
+            <img src="https://picsum.photos/400/400?random=5" alt="Proyek Kampanye Media Sosial" class="post-image">
+
+            <div class="post-content">
+                <div class="post-header">
+                    <img src="Jujutsu Kaisen - Ryomen Sukuna icon_.jpg" alt="Avatar Pengembang" class="post-avatar">
+                    <div class="post-info">
+                        <h4>Kampanye Media Sosial</h4>
+                        <span>Pemasaran Digital</span>
+                    </div>
+                </div>
+
+                <p class="post-caption">
+                    Kampanye media sosial yang dirancang untuk meningkatkan jangkauan
+                    dan interaksi audiens secara signifikan melalui strategi pemasaran digital.
+                </p>
+
+                <div class="post-actions">
+                    <div>
+                        <button class="action-btn view-demo-btn">
+                            <i class="fas fa-eye"></i> Lihat Demo
+                        </button>
+                        <button class="action-btn view-details-btn">
+                            <i class="fas fa-info-circle"></i> Detail
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="post-card"
+            data-image="https://picsum.photos/400/400?random=6"
+            data-caption="Website Portofolio: Website ini sendiri yang dibangun menggunakan HTML, CSS, dan JavaScript untuk menampilkan karya dan keahlian pengembang.">
+
+            <img src="https://picsum.photos/400/400?random=6" alt="Proyek Website Portofolio" class="post-image">
+
+            <div class="post-content">
+                <div class="post-header">
+                    <img src="Jujutsu Kaisen - Ryomen Sukuna icon_.jpg" alt="Avatar Pengembang" class="post-avatar">
+                    <div class="post-info">
+                        <h4>Website Portofolio</h4>
+                        <span>Pengembangan Web</span>
+                    </div>
+                </div>
+
+                <p class="post-caption">
+                    Website portofolio pribadi yang dibuat menggunakan HTML, CSS, dan JavaScript
+                    untuk menampilkan proyek, layanan, dan keahlian secara profesional.
+                </p>
+
+                <div class="post-actions">
+                    <div>
+                        <button class="action-btn view-demo-btn">
+                            <i class="fas fa-eye"></i> Lihat Demo
+                        </button>
+                        <button class="action-btn view-details-btn">
+                            <i class="fas fa-info-circle"></i> Detail
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+    <!-- Modal -->
+    <div id="videoModal" class="modal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <iframe id="videoFrame" src="" allowfullscreen></iframe>
+        </div>
+    </div>
+
+    <!-- Testimonial Section -->
+    <section id="testimonial" class="testimonial">
+        <h2 class="section-title">Testimoni <span class="highlight">Klien</span></h2>
+        <div class="testimonial-container">
+            <div class="testimonial-wrapper">
+                <div class="testimonial-card">
+                    <img src="https://picsum.photos/100/100?random=9" alt="Client 1">
+                    <h4>Klien 1</h4>
+                    <p>Sangat profesional dan responsif selama proses pengerjaan. Semua fitur berjalan dengan baik dan sesuai permintaan. Kami pasti akan bekerja sama lagi ke depannya.</p>
+                </div>
+                <div class="testimonial-card">
+                    <img src="https://picsum.photos/100/100?random=10" alt="Client 2">
+                    <h4>Klien 2</h4>
+                    <p>Hasil kerja yang luar biasa! Perhatian terhadap detail dan pendekatan profesional melampaui semua harapan. Setiap aspek proyek ditangani dengan cermat dan penuh keahlian. Sangat direkomendasikan bagi siapa pun yang mencari layanan berkualitas.</p>
+                </div>
+                <div class="testimonial-card">
+                    <img src="https://picsum.photos/100/100?random=11" alt="Client 3">
+                    <h4>Klien 3</h4>
+                    <p>Kolaborasi yang luar biasa dari awal hingga akhir. Kreativitas dan keterampilan teknis yang ditunjukkan sangat mengesankan. Memberikan apa yang kami butuhkan, tepat waktu, dan melebihi harapan kami.</p>
+                </div>
+            </div>
+            <div class="testimonial-nav">
+                <div class="nav-arrow" id="prevBtn">‹</div>
+                <div class="nav-arrow" id="nextBtn">›</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <h2 class="section-title">Saran dan <span class="highlight">Kritikan!</span></h2>
+        <form class="contact-form">
+            <input type="text" placeholder="Nama Lengkap" required>
+            <input type="email" placeholder="Alamat Email" required>
+            <input type="tel" placeholder="Nomor Hp" required>
+            <input type="text" placeholder="pas123asa@gmail.com" required>
+            <textarea placeholder="Pesan kamu" required></textarea>
+            <button type="submit" class="btn">Kirim Pesan</button>
+        </form>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
